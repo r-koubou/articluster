@@ -12,7 +12,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="plist-cil" Version="2.3.1" />
+        <PackageReference Include="plist-cil" Version="3.0.20" />
     </ItemGroup>
 
     <ItemGroup>
